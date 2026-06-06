@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS サイバーテトリス</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <canvas id="stage" width="300" height="600"></canvas>
+
+        <div class="side-panel">
+            <div class="panel-section">
+                <h2>NEXT</h2>
+                <canvas id="next-stage" width="120" height="120"></canvas>
+            </div>
+            
+            <div class="panel-section">
+                <h2>SCORE</h2>
+                <div id="score-display">00000</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

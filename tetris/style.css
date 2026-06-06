@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    /* 生成した背景画像を読み込む（画像の名前が background.jpg の場合） */
+    background-image: url('background.jpg'); 
+    
+    background-size: cover;      /* 画面いっぱいに画像を広げる */
+    background-position: center; /* 常に画像の中心が画面の真ん中にくるようにする */
+    background-repeat: no-repeat;/* 画像が途中でリピートしないようにする */
+    
+    color: #ecf0f1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* キャンバスとサイドパネルを横に並べるコンテナ */
+.game-container {
+    display: flex;
+    gap: 20px; /* 画面とパネルの間の隙間 */
+    align-items: flex-start;
+}    
+
+/* メイン画面（既存のものに少し追加） */
+#stage {
+    background-color: #1f2833;
+    border: 4px solid #45f3ff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(69, 243, 255, 0.4);
+}
+
+/* サイドパネル全体のデザイン */
+.side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* NEXT枠やSCORE枠の共通デザイン */
+.panel-section {
+    background-color: rgba(31, 40, 51, 0.8); /* 背景を少し透過させてサイバー感を出す */
+    border: 2px solid #45f3ff;
+    border-radius: 6px;
+    padding: 15px;
+    width: 140px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(69, 243, 255, 0.2);
+}
+
+.panel-section h2 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #45f3ff;
+    letter-spacing: 2px;
+}
+
+/* サブのキャンバス */
+#next-stage {
+    background-color: #1f2833;
+    border-radius: 4px;
+}
+
+/* スコアの数字部分 */
+#score-display {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff007f; /* ネオンピンク */
+    font-family: 'Courier New', Courier, monospace; /* デジタル時計っぽいフォント */
+    text-shadow: 0 0 5px rgba(255, 0, 127, 0.5);
+}
+
